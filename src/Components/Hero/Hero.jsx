@@ -9,7 +9,7 @@ const Hero = () => {
           <h1 className='text-5xl md:text-7xl font-semibold'>Hello.</h1>
           <p className='text-3xl md:text-5xl'>I'm Nikhil Prasad</p>
           <h1 className='text-5xl md:text-8xl font-semibold'>Web Developer</h1>
-          <div className='flex flex-col sm:flex-row justify-center md:justify-start gap-4 text-lg md:text-xl mt-6'>
+          <div className='flex flex-row justify-center md:justify-start gap-4 text-lg md:text-xl mt-6'>
             <a href="https://github.com/NikhilPrasad-NP?tab=repositories" target='_blank' rel="noopener noreferrer">
               <button className='bg-[#FFF5E9] text-[#644330] p-3 rounded-lg hover:bg-[#dacdbc]
 transition-all duration-200'>Projects</button>

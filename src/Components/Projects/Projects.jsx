@@ -6,8 +6,8 @@ const Projects = () => {
 
   return (
     <section className='flex justify-center scroll-mt-24' id='projects'>
-      <div className='w-[80%] pt-10 pb-10 mb-10 mt-10'>
-        <div className='text-white text-center text-6xl font-semibold pb-10 mb-10'><h2>Projects</h2></div>
+      <div className='w-[90%] lg:w-[80%] py-10'>
+        <div className='text-white text-center text-4xl md:text-6xl font-semibold pb-2 md:pb-10 mb-2 md:mb-5'><h2>Projects</h2></div>
         <div>
           {projects.map((project, index) => {
             
