@@ -10,7 +10,7 @@ export const projects = [
         description: "A frontend employee management system where admins can assign tasks and employees can accept, complete, or fail them. Built using React and LocalStorage.Task updates are stored using LocalStorage to persist application state.",
         image: EMS,
         github: "https://github.com/NikhilPrasad-NP/employee-management-system",
-        live: ""
+        live: "https://employee-management-system-chi-jet.vercel.app"
     },
     {
         title: "Weather App",
