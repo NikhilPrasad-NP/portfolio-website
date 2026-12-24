@@ -28,13 +28,6 @@ export const projects = [
         github: "https://github.com/NikhilPrasad-NP/weather-App.js",
         live: ""
     },
-    {
-        title: "Currency Converter",
-        tech: ["React", "JavaScript", "Tailwind CSS", "Exchange Rate API"],
-        description: "A currency converter that retrieves live exchange rates from an external API, allowing users to convert between multiple currencies instantly through intuitive interface.",
-        image: Currency,
-        github: "https://github.com/NikhilPrasad-NP/Currency-Converter",
-        live: ""
-    }
+    
 
 ]
